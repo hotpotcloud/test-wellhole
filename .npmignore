@@ -1,0 +1,33 @@
+# 源码
+src/
+example/
+
+# 配置文件
+.husky/
+.vscode/
+.git/
+.gitignore
+tsconfig.json
+tsconfig.*.json
+vite.config.ts
+eslint.config.js
+.prettierrc
+.prettierignore
+
+# 文档
+CONTRIBUTING.md
+CHANGELOG.md
+
+# 其他
+node_modules/
+*.log
+.DS_Store
+.env
+.env.local
+*.tgz
+
+# 保留的文件
+!dist/
+!README.md
+!LICENSE
+!package.json

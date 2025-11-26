@@ -1,0 +1,44 @@
+@import '../src/styles/variables.less';
+
+.doc-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.doc-header {
+  height: 64px;
+  background: @primary-color;
+  color: @background-color;
+  display: flex;
+  align-items: center;
+  padding: 0 @spacing-lg;
+  box-shadow: @box-shadow-base;
+  z-index: 100;
+
+  h1 {
+    font-size: @font-size-xl;
+    font-weight: 600;
+    margin: 0;
+    margin-right: @spacing-md;
+  }
+
+  p {
+    font-size: @font-size-base;
+    opacity: 0.9;
+    margin: 0;
+  }
+}
+
+.doc-content {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+.doc-main {
+  flex: 1;
+  overflow-y: auto;
+  background: @background-color-light;
+}

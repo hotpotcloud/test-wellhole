@@ -97,6 +97,7 @@ pnpm format           # 格式化代码
 运行 `pnpm dev` 启动文档站点，访问 http://localhost:8000
 
 - 📖 [在线文档](https://your-docs-site.com)（部署后）
+- 🏗️ [项目架构设计](PROJECT_ARCHITECTURE.md)
 - 📁 [项目结构说明](PROJECT_STRUCTURE.md)
 - 🤝 [贡献指南](CONTRIBUTING.md)
 - 📝 [更新日志](CHANGELOG.md)

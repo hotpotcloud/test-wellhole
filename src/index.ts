@@ -1,5 +1,6 @@
-// 导出所有组件
-export { default as Button } from './components/Button/index.tsx'
+// 组件
+export { default as Button } from './Button'
+export type { ButtonProps } from './Button'
 
-// 导出类型
-export type { ButtonProps } from './components/Button/index.tsx'
+// 共享工具
+export * from './shared'

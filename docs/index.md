@@ -1,6 +1,6 @@
 ---
 hero:
-  title: Test Wellhole
+  title: Wellhole
   description: 一个基于 React + TypeScript + Less 的现代化组件库
   actions:
     - text: 快速开始

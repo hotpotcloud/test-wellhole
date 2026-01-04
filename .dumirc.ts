@@ -4,9 +4,10 @@ import path from 'path'
 export default defineConfig({
   outputPath: 'docs-dist',
   themeConfig: {
-    name: 'Test Wellhole',
+    name: 'Wellhole    ',
     nav: [
       { title: '指南', link: '/guide' },
+      { title: '指南2', link: '/guide' },
       { title: '组件', link: '/components/button' },
     ],
   },
